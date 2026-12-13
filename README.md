@@ -1,4 +1,4 @@
 # jayfirst-demo
 this is my first git repository
 <br>
-author- jay katariya
+author- jay katariya(iiita)
